@@ -1,160 +1,248 @@
-export default function TrustPayPrototype() {
-  const screens = [
+export default function MusaPortfolio() {
+  const projects = [
     {
-      title: 'Login Screen',
-      subtitle: 'Secure access to your account',
-      content: (
-        <div className="space-y-4">
-          <input
-            type="email"
-            placeholder="Email Address"
-            className="w-full p-3 rounded-xl border"
-          />
-          <input
-            type="password"
-            placeholder="Password"
-            className="w-full p-3 rounded-xl border"
-          />
-          <button className="w-full bg-blue-700 text-white p-3 rounded-xl font-semibold">
-            Login Securely
-          </button>
-          <div className="text-sm text-gray-600 text-center">
-            🔒 Your data is protected with 256-bit encryption
-          </div>
-          <div className="text-sm text-green-600 text-center font-medium">
-            Trusted by 50,000+ users
-          </div>
-        </div>
-      ),
+      title: 'TrustPay Fintech UX Prototype',
+      category: 'UI/UX Design',
+      description:
+        'A trust-focused fintech interface designed to reduce transaction friction and improve user confidence during online payments.',
+      skills: ['React', 'Tailwind CSS', 'UX Research', 'Accessibility'],
     },
     {
-      title: 'Home Dashboard',
-      subtitle: 'Manage your finances with confidence',
-      content: (
-        <div className="space-y-4">
-          <div className="bg-blue-700 text-white p-5 rounded-2xl shadow-lg">
-            <div className="text-sm">Available Balance</div>
-            <div className="text-3xl font-bold mt-2">$12,450.00</div>
-            <div className="mt-2 text-sm">Last login: Today, 9:15 AM</div>
-          </div>
-
-          <div className="grid grid-cols-3 gap-3">
-            <button className="bg-white border p-3 rounded-xl shadow-sm">
-              Send Money
-            </button>
-            <button className="bg-white border p-3 rounded-xl shadow-sm">
-              Pay Bills
-            </button>
-            <button className="bg-white border p-3 rounded-xl shadow-sm">
-              Request Funds
-            </button>
-          </div>
-
-          <div className="bg-white p-4 rounded-2xl border shadow-sm">
-            <div className="font-semibold mb-2">Recent Transactions</div>
-            <ul className="space-y-2 text-sm text-gray-700">
-              <li>✔ Grocery Payment - $120</li>
-              <li>✔ Salary Deposit - $2,000</li>
-              <li>✔ Electricity Bill - $75</li>
-            </ul>
-          </div>
-
-          <div className="bg-green-50 text-green-700 p-3 rounded-xl text-sm border border-green-200">
-            Fraud monitoring active on your account.
-          </div>
-        </div>
-      ),
+      title: 'Telemedicine Growth Strategy',
+      category: 'Digital Strategy',
+      description:
+        'An AI-powered 30-day growth roadmap using SEO, automation, and social campaigns for healthcare engagement.',
+      skills: ['SEO', 'AI Strategy', 'Email Automation', 'Meta Ads'],
     },
     {
-      title: 'Transaction Screen',
-      subtitle: 'Complete your payment securely',
-      content: (
-        <div className="space-y-4">
-          <div className="bg-white border p-4 rounded-2xl shadow-sm">
-            <div className="font-semibold">Recipient</div>
-            <div className="text-gray-600">John Doe</div>
-          </div>
-
-          <div className="bg-white border p-4 rounded-2xl shadow-sm">
-            <div className="font-semibold">Transaction Summary</div>
-            <div className="mt-2 text-gray-700">Amount: $500</div>
-            <div className="text-gray-700">Transfer Fee: $2</div>
-            <div className="text-gray-700 font-semibold">Total: $502</div>
-          </div>
-
-          <button className="w-full bg-green-600 text-white p-3 rounded-xl font-semibold shadow-lg">
-            Confirm Secure Payment
-          </button>
-
-          <div className="bg-blue-50 border border-blue-200 p-4 rounded-xl text-center">
-            <div className="text-blue-700 font-semibold">
-              🔐 Protected Transaction
-            </div>
-            <div className="text-sm text-gray-600 mt-1">
-              Your transfer was completed securely.
-            </div>
-          </div>
-        </div>
-      ),
+      title: 'Mobile Banking Dashboard Redesign',
+      category: 'Product Design',
+      description:
+        'A modern banking dashboard redesign focused on accessibility, usability, and secure navigation experiences.',
+      skills: ['Figma', 'UI Design', 'Wireframing', 'User Flows'],
     },
   ];
 
-  return (
-    <div className="min-h-screen bg-gray-100 p-6">
-      <div className="max-w-6xl mx-auto">
-        <h1 className="text-4xl font-bold text-center text-blue-800 mb-3">
-          TrustPay Fintech UX Prototype
-        </h1>
-        <p className="text-center text-gray-600 mb-10">
-          A trust-focused fintech mobile prototype designed to reduce user friction and improve transaction confidence.
-        </p>
+  const workflow = [
+    'User Research',
+    'AI Market Research',
+    'Wireframing',
+    'UI Design',
+    'Prototype Testing',
+    'Accessibility Audit',
+    'Deployment',
+  ];
 
-        <div className="grid md:grid-cols-3 gap-6">
-          {screens.map((screen, index) => (
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-gray-100 to-gray-200 text-gray-800">
+      {/* HERO SECTION */}
+      <section className="max-w-7xl mx-auto px-6 py-20">
+        <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <p className="text-blue-700 font-semibold uppercase tracking-widest mb-4">
+              UI/UX Designer & Digital Strategist
+            </p>
+
+            <h1 className="text-5xl lg:text-6xl font-bold leading-tight mb-6">
+              Musa Iliya
+            </h1>
+
+            <p className="text-xl text-gray-600 leading-relaxed mb-8">
+              I help fintech startups and SMEs improve customer trust and digital experiences through modern UI/UX design and AI-enhanced strategy solutions.
+            </p>
+
+            <div className="flex flex-wrap gap-4">
+              <a
+                href="mailto:moseselijah821@gmail.com"
+                className="bg-blue-700 hover:bg-blue-800 transition text-white px-6 py-3 rounded-2xl font-semibold shadow-lg"
+              >
+                Contact Me
+              </a>
+
+              <button className="border border-blue-700 text-blue-700 hover:bg-blue-50 transition px-6 py-3 rounded-2xl font-semibold">
+                View Projects
+              </button>
+            </div>
+          </div>
+
+          <div className="bg-white rounded-[2rem] p-8 shadow-2xl border">
+            <div className="bg-gradient-to-br from-blue-700 to-blue-900 text-white rounded-[2rem] p-8 min-h-[350px] flex flex-col justify-center">
+              <p className="uppercase tracking-wider text-sm opacity-80 mb-4">
+                Professional Edge
+              </p>
+
+              <h2 className="text-3xl font-bold leading-snug mb-6">
+                Designing trust-focused digital experiences that improve usability, engagement, and customer confidence.
+              </h2>
+
+              <div className="space-y-3 text-blue-100">
+                <div>✔ UI/UX Design</div>
+                <div>✔ Digital Strategy</div>
+                <div>✔ Accessibility-First Design</div>
+                <div>✔ AI-Enhanced Workflows</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ABOUT SECTION */}
+      <section className="max-w-7xl mx-auto px-6 py-16">
+        <div className="bg-white rounded-[2rem] p-10 shadow-xl border">
+          <h2 className="text-4xl font-bold text-blue-800 mb-6">About Me</h2>
+
+          <p className="text-lg leading-relaxed text-gray-600 mb-6">
+            I am a UI/UX Designer and Digital Strategist passionate about creating secure, user-friendly, and accessible digital experiences. My work combines modern design principles, AI-assisted workflows, and problem-solving strategies to help businesses improve customer engagement and trust.
+          </p>
+
+          <div className="grid md:grid-cols-3 gap-6 mt-10">
+            <div className="bg-gray-50 p-6 rounded-2xl border hover:shadow-lg transition">
+              <h3 className="font-bold text-xl mb-3 text-blue-700">UX Design</h3>
+              <p className="text-gray-600">
+                Designing intuitive interfaces and user flows that reduce friction and improve usability.
+              </p>
+            </div>
+
+            <div className="bg-gray-50 p-6 rounded-2xl border hover:shadow-lg transition">
+              <h3 className="font-bold text-xl mb-3 text-blue-700">Digital Strategy</h3>
+              <p className="text-gray-600">
+                Creating AI-powered growth strategies using SEO, automation, and audience research.
+              </p>
+            </div>
+
+            <div className="bg-gray-50 p-6 rounded-2xl border hover:shadow-lg transition">
+              <h3 className="font-bold text-xl mb-3 text-blue-700">Accessibility</h3>
+              <p className="text-gray-600">
+                Building inclusive digital experiences aligned with WCAG accessibility standards.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* PROJECTS */}
+      <section className="max-w-7xl mx-auto px-6 py-16">
+        <div className="flex items-center justify-between mb-10">
+          <div>
+            <h2 className="text-4xl font-bold text-blue-800 mb-3">
+              Featured Projects
+            </h2>
+            <p className="text-gray-600 text-lg">
+              Selected portfolio projects showcasing UX, fintech, and AI-enhanced strategy solutions.
+            </p>
+          </div>
+        </div>
+
+        <div className="grid lg:grid-cols-3 gap-8">
+          {projects.map((project, index) => (
             <div
               key={index}
-              className="bg-gray-50 rounded-[2rem] shadow-2xl border p-5 min-h-[650px]"
+              className="bg-white rounded-[2rem] border shadow-xl p-8 hover:-translate-y-1 transition"
             >
-              <div className="bg-white rounded-[2rem] p-5 h-full border">
-                <div className="mb-6">
-                  <h2 className="text-2xl font-bold text-blue-800">
-                    {screen.title}
-                  </h2>
-                  <p className="text-gray-500 mt-1">{screen.subtitle}</p>
-                </div>
+              <div className="inline-block bg-blue-100 text-blue-700 text-sm font-semibold px-4 py-2 rounded-full mb-5">
+                {project.category}
+              </div>
 
-                {screen.content}
+              <h3 className="text-2xl font-bold mb-4 text-gray-800">
+                {project.title}
+              </h3>
+
+              <p className="text-gray-600 leading-relaxed mb-6">
+                {project.description}
+              </p>
+
+              <div className="flex flex-wrap gap-2">
+                {project.skills.map((skill, skillIndex) => (
+                  <span
+                    key={skillIndex}
+                    className="bg-gray-100 text-gray-700 text-sm px-3 py-2 rounded-full"
+                  >
+                    {skill}
+                  </span>
+                ))}
               </div>
             </div>
           ))}
         </div>
+      </section>
 
-        <div className="mt-12 bg-white rounded-2xl p-6 shadow-lg border">
-          <h2 className="text-2xl font-bold text-blue-800 mb-4">
-            User Flow Map
-          </h2>
+      {/* WORKFLOW */}
+      <section className="max-w-7xl mx-auto px-6 py-16">
+        <div className="bg-blue-900 text-white rounded-[2rem] p-10 shadow-2xl">
+          <h2 className="text-4xl font-bold mb-6">My Workflow</h2>
 
-          <div className="space-y-3 text-gray-700">
-            <div>1. User Opens App</div>
-            <div>↓</div>
-            <div>2. Secure Login Authentication</div>
-            <div>↓</div>
-            <div>3. Home Dashboard</div>
-            <div>↓</div>
-            <div>4. Select Transaction Type</div>
-            <div>↓</div>
-            <div>5. Enter Recipient Details</div>
-            <div>↓</div>
-            <div>6. AI Fraud Verification</div>
-            <div>↓</div>
-            <div>7. Review Transaction Summary</div>
-            <div>↓</div>
-            <div>8. Confirm Payment</div>
-            <div>↓</div>
-            <div>9. Success Receipt + Notification</div>
+          <p className="text-blue-100 text-lg mb-10 max-w-3xl">
+            I use a structured AI-enhanced workflow to research, design, test, and deploy modern digital experiences.
+          </p>
+
+          <div className="grid md:grid-cols-4 gap-6">
+            {workflow.map((step, index) => (
+              <div
+                key={index}
+                className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/10"
+              >
+                <div className="text-4xl font-bold text-blue-300 mb-4">
+                  0{index + 1}
+                </div>
+                <div className="font-semibold text-lg">{step}</div>
+              </div>
+            ))}
           </div>
         </div>
-      </div>
+      </section>
+
+      {/* ACCESSIBILITY */}
+      <section className="max-w-7xl mx-auto px-6 py-16">
+        <div className="grid lg:grid-cols-2 gap-8">
+          <div className="bg-white rounded-[2rem] p-8 shadow-xl border">
+            <h2 className="text-3xl font-bold text-blue-800 mb-5">
+              Accessibility Commitment
+            </h2>
+
+            <ul className="space-y-4 text-gray-600 leading-relaxed">
+              <li>✔ Alt-text descriptions for all portfolio images</li>
+              <li>✔ High color contrast for readability</li>
+              <li>✔ Captions for multimedia content</li>
+              <li>✔ Responsive and mobile-friendly layouts</li>
+              <li>✔ WCAG-inspired accessibility practices</li>
+            </ul>
+          </div>
+
+          <div className="bg-white rounded-[2rem] p-8 shadow-xl border">
+            <h2 className="text-3xl font-bold text-blue-800 mb-5">
+              Data Privacy & Trust
+            </h2>
+
+            <ul className="space-y-4 text-gray-600 leading-relaxed">
+              <li>✔ Secure handling of sensitive project data</li>
+              <li>✔ GDPR-inspired privacy practices</li>
+              <li>✔ Ethical AI and user-centered design</li>
+              <li>✔ Transparent communication and workflows</li>
+              <li>✔ Accessibility and privacy-first thinking</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* CONTACT */}
+      <section className="max-w-7xl mx-auto px-6 py-20">
+        <div className="bg-gradient-to-r from-blue-700 to-blue-900 text-white rounded-[2rem] p-12 text-center shadow-2xl">
+          <h2 className="text-4xl font-bold mb-5">
+            Let’s Build Something Meaningful
+          </h2>
+
+          <p className="text-blue-100 text-lg max-w-2xl mx-auto mb-8 leading-relaxed">
+            Interested in working together on UX design, digital strategy, or AI-enhanced product experiences? Let’s connect.
+          </p>
+
+          <a
+            href="mailto:moseselijah821@gmail.com"
+            className="inline-block bg-white text-blue-800 hover:bg-gray-100 transition px-8 py-4 rounded-2xl font-bold shadow-lg"
+          >
+            moseselijah821@gmail.com
+          </a>
+        </div>
+      </section>
     </div>
   );
 }
